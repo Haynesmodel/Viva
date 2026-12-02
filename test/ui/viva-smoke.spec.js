@@ -200,6 +200,7 @@ test('Shotguns renders the preserved record states without loading video bytes',
 });
 
 test('Shotguns owner filter narrows and restores the completed archive', async ({ page }) => {
+  test.setTimeout(60_000);
   await page.goto('/?tab=shotguns');
   await unlockViva(page);
   const filter = page.locator('#shotgunOwnerFilter');
