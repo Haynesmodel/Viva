@@ -8,11 +8,11 @@ const root = path.join(__dirname, '..');
 
 test('Viva canonical assets preserve the Shotguns contract and omit transaction data', () => {
   const shotguns = JSON.parse(fs.readFileSync(path.join(root, 'assets/Shotguns.json'), 'utf8'));
-  assert.equal(shotguns.length, 161);
-  assert.equal(shotguns.filter(row => row.completed).length, 155);
-  assert.equal(shotguns.filter(row => !row.completed).length, 6);
+  assert.equal(shotguns.length, 173);
+  assert.equal(shotguns.filter(row => row.completed).length, 163);
+  assert.equal(shotguns.filter(row => !row.completed).length, 10);
   assert.deepEqual(shotguns.filter(row => !row.completed).map(row => row.owner).sort(),
-    ['Leah', 'Leah', 'Marian', 'Mino', 'Mino', 'Will']);
+    ['Leah', 'Leah', 'Leah', 'Marian', 'Mino', 'Wei', 'Will', 'Will', 'Will', 'Will']);
   assert.deepEqual(shotguns.filter(row => row.week === 9 && row.cause.startsWith('Started player:'))
     .map(row => [row.owner, row.cause, row.due_date]).sort(), [
     ['Leah', 'Started player: Patriots D/ST (-5 points)', '2026-11-12'],
@@ -25,18 +25,23 @@ test('Viva canonical assets preserve the Shotguns contract and omit transaction 
     .map(row => [row.owner, row.cause, row.due_date, row.completed]).sort(), [
     ['Joe', 'Started player: Omar Cooper Jr. (0 points)', '2026-11-19', true],
     ['Leah', 'Started player: Patriots D/ST (-2 points)', '2026-11-19', false],
-    ['Mino', 'Started player: David Montgomery (0 points)', '2026-11-19', false],
+    ['Mino', 'Started player: David Montgomery (0 points)', '2026-11-19', true],
     ['Wei', 'Started player: Jordan Addison (0 points)', '2026-11-19', true],
   ]);
   for (const [id, mediaKey] of Object.entries({
     'shotgun-joe-2026-11-15-week-10-player-4723820': 'Joe/IMG_2650.mov',
     'shotgun-wei-2026-11-15-week-10-player-4429205': 'Wei/IMG_7856.mov',
-    'shotgun-mino-2026-11-08-week-9-player-4426354': 'Mino/IMG_5376.mov',
+    'shotgun-mino-2026-11-08-week-9-player-4426354': 'Mino/IMG_5320.mov',
+    'shotgun-leah-2026-11-08-week-9-player-16017': 'Leah/IMG_5320.mov',
+    'shotgun-mino-2026-11-15-week-10-player-4035538': 'Mino/IMG_5376.mov',
+    'shotgun-marian-2026-11-08-week-9-player-4612826': 'Marian/IMG_6409.mov',
+    'shotgun-will-2026-11-08-week-9-player-4597500': 'Will/IMG_7179.mov',
+    'shotgun-will-2026-11-12-week-10-carryover': 'Will/IMG_7180.MOV',
+    'shotgun-joe-2026-11-22-week-11-player-3128429': 'Joe/IMG_2657.mov',
+    'shotgun-malcolm-2026-11-22-week-11-player-4697815': 'Malcolm/IMG_6504.mov',
+    'shotgun-malcolm-2026-11-26-week-12-carryover-rachaad-white': 'Malcolm/IMG_6611.mov',
   })) assert.ok(shotguns.some(row => row.id === id && row.completed && row.media_key === mediaKey));
-  assert.ok(shotguns.some(row => row.id === 'shotgun-mino-2026-11-12-week-10-carryover'
-    && row.date === '2026-11-12' && row.due_date === '2026-11-19'
-    && row.cause === 'Carryover: Week 9 George Pickens missed Nov 12 deadline'
-    && !row.completed && row.media_key === null));
+  assert.equal(shotguns.some(row => row.id === 'shotgun-mino-2026-11-12-week-10-carryover'), false);
   assert.deepEqual(shotguns.find(row => row.id === 'shotgun-kylie-2026-11-19-commissioner-redo'), {
     id: 'shotgun-kylie-2026-11-19-commissioner-redo', owner: 'Kylie', week: null,
     date: '2026-11-19', due_date: null,
@@ -44,6 +49,13 @@ test('Viva canonical assets preserve the Shotguns contract and omit transaction 
     completed: true, media_key: 'Kylie/IMG_3186.mov',
   });
   assert.equal(shotguns.filter(row => row.media_key === 'Kylie/IMG_3186.mov').length, 1);
+  assert.equal(shotguns.some(row => row.media_key === 'Malcolm/IMG_6613.mov'), false);
+  assert.deepEqual(shotguns.filter(row => row.week === 12 && row.cause.startsWith('Started player:'))
+    .map(row => [row.owner, row.cause, row.completed]).sort(), [
+    ['Marian', 'Started player: Ryan Flournoy (0 points)', false],
+    ['Mino', 'Started player: Colston Loveland (-0.5 points)', false],
+    ['Wei', 'Started player: Lions D/ST (0 points)', false],
+  ]);
   assert.deepEqual(shotguns.filter(row => row.week === 8 && !row.completed && row.cause.startsWith('Started player:'))
     .map(row => row.owner), []);
   for (const [id, mediaKey] of Object.entries({

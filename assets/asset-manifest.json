@@ -1,13 +1,13 @@
 {
   "assets": {
     "CurrentSeason": {
-      "bytes": 28226,
+      "bytes": 28214,
       "path": "assets/CurrentSeason.json",
       "required": false,
       "rows": 84,
       "season_max": 2026,
       "season_min": 2026,
-      "sha256": "sha256:4ca316e7e8a23946db2c3973572e60871e26ba7a71297ed31c73f1db6eb9b3eb"
+      "sha256": "sha256:c236b1faff0daf343dc3a08d8f785f05282e60aec187e09605b505fd2299b65d"
     },
     "DraftSpot": {
       "bytes": 74856,
@@ -46,16 +46,16 @@
       "sha256": "sha256:00a67bf1fd3300a6ceaccf00fd9629e2865fdd0f7d65cc3e8ada1f4d0eb16346"
     },
     "Shotguns": {
-      "bytes": 41426,
+      "bytes": 44879,
       "path": "assets/Shotguns.json",
       "required": false,
-      "rows": 161,
+      "rows": 173,
       "season_max": null,
       "season_min": null,
-      "sha256": "sha256:efa0f5d4083911a451b0a71b5ca56964528f09fa3730e1be987b3515c6f36842"
+      "sha256": "sha256:007380c069e6495ad864412ad076304d34979690c47e93ce9f8e63caeeb0ec56"
     }
   },
-  "data_version": "sha256:4d4b48d00757cecb892548ae2649557107b6bd4a113bd26618f9a91b8ffcc5c7",
+  "data_version": "sha256:4891b8c985fe6937ab6b11465e571a79c1c281564b95179990481180141e4877",
   "derived": {
     "bytes": 127374,
     "path": "assets/DerivedStats.json",

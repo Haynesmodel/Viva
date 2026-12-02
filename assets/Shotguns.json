@@ -1506,8 +1506,8 @@
     "date": "2026-11-08",
     "due_date": "2026-11-12",
     "cause": "Started player: Patriots D/ST (-5 points)",
-    "completed": false,
-    "media_key": null
+    "completed": true,
+    "media_key": "Leah/IMG_5320.mov"
   },
   {
     "id": "shotgun-marian-2026-11-08-week-9-player-4612826",
@@ -1516,8 +1516,8 @@
     "date": "2026-11-08",
     "due_date": "2026-11-12",
     "cause": "Started player: Ladd McConkey (0 points)",
-    "completed": false,
-    "media_key": null
+    "completed": true,
+    "media_key": "Marian/IMG_6409.mov"
   },
   {
     "id": "shotgun-mino-2026-11-08-week-9-player-4426354",
@@ -1527,7 +1527,7 @@
     "due_date": "2026-11-12",
     "cause": "Started player: George Pickens (0 points)",
     "completed": true,
-    "media_key": "Mino/IMG_5376.mov"
+    "media_key": "Mino/IMG_5320.mov"
   },
   {
     "id": "shotgun-will-2026-11-08-week-9-player-4597500",
@@ -1536,8 +1536,8 @@
     "date": "2026-11-08",
     "due_date": "2026-11-12",
     "cause": "Started player: Adonai Mitchell (0 points)",
-    "completed": false,
-    "media_key": null
+    "completed": true,
+    "media_key": "Will/IMG_7179.mov"
   },
   {
     "id": "shotgun-erin-2026-10-29-week-8-carryover",
@@ -1586,18 +1586,8 @@
     "date": "2026-11-15",
     "due_date": "2026-11-19",
     "cause": "Started player: David Montgomery (0 points)",
-    "completed": false,
-    "media_key": null
-  },
-  {
-    "id": "shotgun-mino-2026-11-12-week-10-carryover",
-    "owner": "Mino",
-    "week": 10,
-    "date": "2026-11-12",
-    "due_date": "2026-11-19",
-    "cause": "Carryover: Week 9 George Pickens missed Nov 12 deadline",
-    "completed": false,
-    "media_key": null
+    "completed": true,
+    "media_key": "Mino/IMG_5376.mov"
   },
   {
     "id": "shotgun-kylie-2026-11-19-commissioner-redo",
@@ -1608,5 +1598,135 @@
     "cause": "Redo required by Malcolm: Previous shotgun deemed invalid",
     "completed": true,
     "media_key": "Kylie/IMG_3186.mov"
+  },
+  {
+    "id": "shotgun-joe-2026-11-22-week-11-player-3128429",
+    "owner": "Joe",
+    "week": 11,
+    "date": "2026-11-22",
+    "due_date": "2026-11-26",
+    "cause": "Started player: Courtland Sutton (0 points)",
+    "completed": true,
+    "media_key": "Joe/IMG_2657.mov"
+  },
+  {
+    "id": "shotgun-will-2026-11-22-week-11-player-16024",
+    "owner": "Will",
+    "week": 11,
+    "date": "2026-11-22",
+    "due_date": "2026-11-26",
+    "cause": "Started player: Chargers D/ST (0 points)",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-malcolm-2026-11-22-week-11-player-4697815",
+    "owner": "Malcolm",
+    "week": 11,
+    "date": "2026-11-22",
+    "due_date": "2026-11-26",
+    "cause": "Started player: Rachaad White (0 points)",
+    "completed": true,
+    "media_key": "Malcolm/IMG_6504.mov"
+  },
+  {
+    "id": "shotgun-wei-2026-11-29-week-12-player-16008",
+    "owner": "Wei",
+    "week": 12,
+    "date": "2026-11-29",
+    "due_date": "2026-12-03",
+    "cause": "Started player: Lions D/ST (0 points)",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-mino-2026-11-29-week-12-player-4723086",
+    "owner": "Mino",
+    "week": 12,
+    "date": "2026-11-29",
+    "due_date": "2026-12-03",
+    "cause": "Started player: Colston Loveland (-0.5 points)",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-marian-2026-11-29-week-12-player-5083754",
+    "owner": "Marian",
+    "week": 12,
+    "date": "2026-11-29",
+    "due_date": "2026-12-03",
+    "cause": "Started player: Ryan Flournoy (0 points)",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-will-2026-11-12-week-10-carryover",
+    "owner": "Will",
+    "week": 10,
+    "date": "2026-11-12",
+    "due_date": "2026-11-19",
+    "cause": "Carryover: Week 9 Adonai Mitchell missed Nov 12 deadline",
+    "completed": true,
+    "media_key": "Will/IMG_7180.MOV"
+  },
+  {
+    "id": "shotgun-will-2026-11-19-week-11-carryover",
+    "owner": "Will",
+    "week": 11,
+    "date": "2026-11-19",
+    "due_date": "2026-11-26",
+    "cause": "Carryover: Week 10 Adonai Mitchell carryover missed Nov 19 deadline",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-will-2026-11-26-week-12-carryover-week-11-carryover",
+    "owner": "Will",
+    "week": 12,
+    "date": "2026-11-26",
+    "due_date": "2026-12-03",
+    "cause": "Carryover: Week 11 Adonai Mitchell carryover missed Nov 26 deadline",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-will-2026-11-26-week-12-carryover-chargers-dst",
+    "owner": "Will",
+    "week": 12,
+    "date": "2026-11-26",
+    "due_date": "2026-12-03",
+    "cause": "Carryover: Week 11 Chargers D/ST missed Nov 26 deadline",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-leah-2026-11-19-week-11-carryover",
+    "owner": "Leah",
+    "week": 11,
+    "date": "2026-11-19",
+    "due_date": "2026-11-26",
+    "cause": "Carryover: Week 10 Patriots D/ST missed Nov 19 deadline",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-leah-2026-11-26-week-12-carryover",
+    "owner": "Leah",
+    "week": 12,
+    "date": "2026-11-26",
+    "due_date": "2026-12-03",
+    "cause": "Carryover: Week 11 Patriots D/ST carryover missed Nov 26 deadline",
+    "completed": false,
+    "media_key": null
+  },
+  {
+    "id": "shotgun-malcolm-2026-11-26-week-12-carryover-rachaad-white",
+    "owner": "Malcolm",
+    "week": 12,
+    "date": "2026-11-26",
+    "due_date": "2026-12-03",
+    "cause": "Carryover: Week 11 Rachaad White missed Nov 26 deadline",
+    "completed": true,
+    "media_key": "Malcolm/IMG_6611.mov"
   }
 ]

@@ -1,5 +1,8 @@
 # Shotgun submissions reconciled November 20, 2026
 
+> The Mino assignment and ledger balances below are superseded by the earlier
+> joint-recording evidence in [the December 2 reconciliation](SHOTGUN_SUBMISSIONS_2026-12-02.md).
+
 This follow-up uses the November 12 ledger in
 [PR #41](https://github.com/Haynesmodel/Viva/pull/41), commit
 `b24d3da3d5c71fd75da522d310a810d407f4e4ba`. It accounts for all four submitted

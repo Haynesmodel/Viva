@@ -148,17 +148,21 @@ merges its own PR. No administration-scoped preflight credential is used.
 
 ## Shotguns and external media
 
-`assets/Shotguns.json` is the source of record for 161 rows: 155 completed and
-media-backed, plus 6 recorded as owed, reconciled November 20, 2026. Joe and
-Wei’s new recordings settle their verified Week 10 obligations; Mino’s settles
-Week 9 George Pickens and establishes a missed-November-12 carryover. All four
-Week 10 score-based obligations are included. Kylie’s recording completes a
-commissioner-required redo: the user confirmed Malcolm invalidated an earlier
-shotgun. Its original week and ruling date are unspecified; the record uses
-the new recording date with no inferred week or deadline. These
-balances are not a complete assessment of the November 12/19 carryover
-cutoffs; unsubmitted completion evidence must be reconciled first. See
-[`SHOTGUN_SUBMISSIONS_2026-11-20.md`](SHOTGUN_SUBMISSIONS_2026-11-20.md).
+`assets/Shotguns.json` is the source of record for 173 rows: 163 completed and
+media-backed, plus 10 owed through Week 12, reconciled December 2, 2026.
+All 144 team starter totals through Week 12 match finalized ESPN scores. The
+joint Mino/Leah recording settles both Week 9 obligations before their deadline;
+Mino’s later recording moves to Week 10 David Montgomery and his previously
+inferred November 12 carryover is removed. Seven documented deadline
+carryovers are added under the existing rule. Four resubmissions are exact
+duplicates. One extra Malcolm recording remains unassigned pending a documented
+cause. See [submission evidence](SHOTGUN_SUBMISSIONS_2026-12-02.md) and
+[score refresh](DATA_REFRESH_2026-12-02.md) for assignments, hashes, and balances.
+The December 3 cutoff has not passed.
+
+The November 20 reconciliation and its Mino assignment are superseded by the
+joint-recording evidence above; its historical report remains available at
+[SHOTGUN_SUBMISSIONS_2026-11-20.md](SHOTGUN_SUBMISSIONS_2026-11-20.md).
 
 The November 12 reconciliation contained 155 rows: 151 completed and 4 owed.
 The refresh adds four Week 9 starter obligations and reconciles three new
