@@ -17,7 +17,7 @@ generic dashboard with a league logo applied afterward. It brings rigorous
 historical analysis, a populated current-season command center, and the
 gloriously specific accountability of Shotguns into one bespoke league
 identity. The repository currently carries 486 head-to-head rows, 66
-season-summary rows across six verified seasons, nine named rivalry groups, 173
+season-summary rows across six verified seasons, nine named rivalry groups, 174
 curated Shotguns records, and verified historical draft order for 2020–2025.
 
 - **Auditable by construction.** Canonical JSON, typed validators, generated
@@ -87,11 +87,11 @@ owner assets, Shotguns records, or the media host.
 - `assets/CurrentSeason.json` contains the configured current-season snapshot.
   Verified historical draft order is populated for the approved 2020–2025
   seasons; future or unverified seasons remain intentionally unavailable.
-- `assets/Shotguns.json` contains 173 curated records: 163 completed and
+- `assets/Shotguns.json` contains 174 curated records: 164 completed and
   media-backed, plus 10 owed through Week 12, reconciled December 2, 2026.
   The joint Mino/Leah recording corrects Mino’s earlier assignment and removes
-  an unsupported carryover. One extra Malcolm recording awaits a documented
-  cause and has no speculative completion credit. See the
+  an unsupported carryover. Malcolm’s additional recording is included as an
+  inferred redo, with its original cause explicitly unconfirmed. See the
   [submission reconciliation](docs/SHOTGUN_SUBMISSIONS_2026-12-02.md).
   Completed records contain stable `media_key` values; video bytes remain
   outside the Pages artifact and resolve through `VITE_VIVA_MEDIA_BASE_URL`.

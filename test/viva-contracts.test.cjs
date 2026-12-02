@@ -8,8 +8,8 @@ const root = path.join(__dirname, '..');
 
 test('Viva canonical assets preserve the Shotguns contract and omit transaction data', () => {
   const shotguns = JSON.parse(fs.readFileSync(path.join(root, 'assets/Shotguns.json'), 'utf8'));
-  assert.equal(shotguns.length, 173);
-  assert.equal(shotguns.filter(row => row.completed).length, 163);
+  assert.equal(shotguns.length, 174);
+  assert.equal(shotguns.filter(row => row.completed).length, 164);
   assert.equal(shotguns.filter(row => !row.completed).length, 10);
   assert.deepEqual(shotguns.filter(row => !row.completed).map(row => row.owner).sort(),
     ['Leah', 'Leah', 'Leah', 'Marian', 'Mino', 'Wei', 'Will', 'Will', 'Will', 'Will']);
@@ -49,7 +49,12 @@ test('Viva canonical assets preserve the Shotguns contract and omit transaction 
     completed: true, media_key: 'Kylie/IMG_3186.mov',
   });
   assert.equal(shotguns.filter(row => row.media_key === 'Kylie/IMG_3186.mov').length, 1);
-  assert.equal(shotguns.some(row => row.media_key === 'Malcolm/IMG_6613.mov'), false);
+  assert.deepEqual(shotguns.find(row => row.id === 'shotgun-malcolm-2026-11-30-inferred-redo'), {
+    id: 'shotgun-malcolm-2026-11-30-inferred-redo', owner: 'Malcolm', week: null,
+    date: '2026-11-30', due_date: null,
+    cause: 'Redo inferred: Follow-up to Week 12 Rachaad White carryover (cause unconfirmed)',
+    completed: true, media_key: 'Malcolm/IMG_6613.mov',
+  });
   assert.deepEqual(shotguns.filter(row => row.week === 12 && row.cause.startsWith('Started player:'))
     .map(row => [row.owner, row.cause, row.completed]).sort(), [
     ['Marian', 'Started player: Ryan Flournoy (0 points)', false],

@@ -2,9 +2,10 @@
 
 Continues [PR #41](https://github.com/Haynesmodel/Viva/pull/41) from
 `105f8b97b848098a5284f1b49a2297936468a386`. Twelve submissions resolve to
-four exact duplicates and eight new originals. Seven new recordings receive
-eight completion credits because the joint clip contains one shotgun per owner.
-The third Malcolm recording remains unassigned pending a documented cause.
+four exact duplicates and eight new originals. Eight new recordings receive
+nine completion credits because the joint clip contains one shotgun per owner.
+Malcolm’s third recording is included as an inferred redo under the user’s
+instruction to make the best chronological assignment; its cause is unconfirmed.
 
 ## Recording evidence and assignments
 
@@ -15,7 +16,7 @@ match existing object byte counts, MD5 ETags, and streamed SHA-256 hashes.
 
 | Owner | Original | Recorded (CST) | Assignment |
 |---|---|---|---|
-| Malcolm | `IMG_6613.mov` | 2026-11-30 16:37:32 | New original; assignment pending commissioner clarification. No invented obligation, completion credit, or upload. |
+| Malcolm | `IMG_6613.mov` | 2026-11-30 16:37:32 | Inferred redo following the Week 12 carryover recording made 4 minutes 55 seconds earlier. User authorized the best chronological guess; original cause is unconfirmed. No new score-earned or deadline obligation is inferred. |
 | Malcolm | `IMG_6611.mov` | 2026-11-30 16:32:37 | Completes the Week 12 carryover from Week 11 Rachaad White missing the Nov 26 cutoff. |
 | Will | `IMG_7180.MOV` | 2026-11-29 21:20:45 | Completes the oldest remaining debt: Week 10 Adonai Mitchell carryover. Later carryovers and Week 11 Chargers D/ST remain owed. |
 | Malcolm | `IMG_6504.mov` | 2026-11-26 21:44:16 | Completes Week 11 Rachaad White after the Nov 26 cutoff; a separate carryover is required. |
@@ -64,19 +65,26 @@ weekly successor, rather than repeatedly penalizing its parent.
   remain owed along with Week 11 Chargers D/ST.
 - Malcolm’s November 26 21:44 recording completes Week 11 Rachaad White
   after the cutoff. One Week 12 carryover is added and completed by his
-  November 30 16:32 recording. The 16:37 recording has no remaining documented
-  obligation; it is retained in this evidence report without speculative credit.
+  November 30 16:32 recording. The 16:37 recording follows 4 minutes 55 seconds
+  later. With the user’s
+  authorization to make the best chronological guess, it is included as an
+  inferred redo of the immediately preceding completion. Its original cause
+  remains unconfirmed; no extra score-earned or carryover debt is invented.
 
-The user was asked to clarify Malcolm’s extra recordings and any commissioner
-exceptions to the documented deadline/assignment rules. Those answers may
-change assignments; this report explicitly records the rule used. The next
+The user confirmed applying the documented deadline/oldest-debt-first rule
+and instructed: “Unsure. Take your best guess based on time and when they
+were sent” for Malcolm’s extra recordings. Recording metadata supplies the
+chronology; this chat’s submission order differs and supplies no historical
+send timestamps. The third recording’s redo cause is therefore an explicit
+inference, with no week or due date assigned. The next
 December 3 cutoff has not passed as of this December 2 refresh.
 
 ## Original-file integrity
 
-The eight assigned object keys from seven new originals are verified with
+The nine assigned object keys from eight new originals are verified with
 HEAD byte counts, streamed SHA-256, and HTTP 206 byte-range responses. Existing
-objects are never overwritten. The unassigned Malcolm original is not uploaded.
+objects are never overwritten. All eight new originals are uploaded, including
+the inferred redo.
 No video bytes or raw provider responses are committed to Git or the site artifact.
 
 | Original | Bytes | SHA-256 |
@@ -96,13 +104,13 @@ No video bytes or raw provider responses are committed to Git or the site artifa
 
 ## Ledger totals
 
-The archive contains **173 obligations: 163 completed and 10 owed**. Relative
+The archive contains **174 obligations: 164 completed and 10 owed**. Relative
 to the previous MR head: six earned obligations and seven supported carryovers
-are added; the disproved Mino carryover is removed; eight new completion credits
-are added. All previous completed records except the corrected Mino media
-assignment remain unchanged. No recording receives duplicate credit.
+and one inferred redo are added; the disproved Mino carryover is removed; nine
+new completion credits are added. All previous completed records except the
+corrected Mino media assignment remain unchanged. No recording receives duplicate credit.
 
 The 2026 football season contains **63 earned obligations, 14 carryovers, and
-1 commissioner-required redo**. January 2026 recordings belong to the prior
-football season. See [the score refresh](DATA_REFRESH_2026-12-02.md) for the
+1 commissioner-required redo and 1 inferred redo**. January 2026 recordings
+belong to the prior football season. See [the score refresh](DATA_REFRESH_2026-12-02.md) for the
 remaining debts and source checks.

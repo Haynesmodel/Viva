@@ -148,15 +148,16 @@ merges its own PR. No administration-scoped preflight credential is used.
 
 ## Shotguns and external media
 
-`assets/Shotguns.json` is the source of record for 173 rows: 163 completed and
+`assets/Shotguns.json` is the source of record for 174 rows: 164 completed and
 media-backed, plus 10 owed through Week 12, reconciled December 2, 2026.
 All 144 team starter totals through Week 12 match finalized ESPN scores. The
 joint Mino/Leah recording settles both Week 9 obligations before their deadline;
 Mino’s later recording moves to Week 10 David Montgomery and his previously
 inferred November 12 carryover is removed. Seven documented deadline
 carryovers are added under the existing rule. Four resubmissions are exact
-duplicates. One extra Malcolm recording remains unassigned pending a documented
-cause. See [submission evidence](SHOTGUN_SUBMISSIONS_2026-12-02.md) and
+duplicates. Malcolm’s additional November 30 recording is included as an
+inferred redo; its original cause remains unconfirmed. See
+[submission evidence](SHOTGUN_SUBMISSIONS_2026-12-02.md) and
 [score refresh](DATA_REFRESH_2026-12-02.md) for assignments, hashes, and balances.
 The December 3 cutoff has not passed.
 

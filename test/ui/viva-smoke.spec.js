@@ -178,11 +178,11 @@ test('Shotguns renders the preserved record states without loading video bytes',
   await page.goto('/?tab=shotguns');
   await unlockViva(page);
   await expect(page.locator('.shotgun-metric').nth(0)).toContainText('Owed10');
-  await expect(page.locator('.shotgun-metric').nth(1)).toContainText('Completed163');
+  await expect(page.locator('.shotgun-metric').nth(1)).toContainText('Completed164');
   await expect(page.locator('#shotgunDialog')).toBeHidden();
   await expect(page.locator('.shotgun-owner-tile')).toHaveCount(13);
   await expect(page.locator('.shotgun-owner-tile:not([open])')).toHaveCount(13);
-  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(163);
+  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(164);
   await page.locator('.shotgun-owner-tile').first().locator('summary').click();
   await expect(page.locator('.shotgun-owner-tile').first()).toHaveAttribute('open', '');
   await expect(page.locator('#recentShotgunsHeading')).toHaveText('Recently complete');
@@ -193,8 +193,8 @@ test('Shotguns renders the preserved record states without loading video bytes',
   await expect(page.locator('.shotgun-owner-overview-card')).toHaveCount(13);
   await expect(page.locator('#shotgunOwnerFilter option')).toHaveCount(14);
   const labels = await page.locator('.shotgun-play').evaluateAll(buttons => buttons.map(button => button.getAttribute('aria-label')));
-  expect(labels).toHaveLength(168);
-  expect(new Set(labels).size).toBe(168);
+  expect(labels).toHaveLength(169);
+  expect(new Set(labels).size).toBe(169);
   expect(labels.every(label => label?.startsWith('Play '))).toBe(true);
   expect(videoRequests).toEqual([]);
 });
@@ -257,6 +257,7 @@ test('Shotguns owner filter narrows and restores the completed archive', async (
     ['Joe', 'shotgun-joe-2026-11-22-week-11-player-3128429', 'Joe/IMG_2657.mov'],
     ['Malcolm', 'shotgun-malcolm-2026-11-22-week-11-player-4697815', 'Malcolm/IMG_6504.mov'],
     ['Malcolm', 'shotgun-malcolm-2026-11-26-week-12-carryover-rachaad-white', 'Malcolm/IMG_6611.mov'],
+    ['Malcolm', 'shotgun-malcolm-2026-11-30-inferred-redo', 'Malcolm/IMG_6613.mov'],
     ['Erin', 'shotgun-erin-2026-10-29-week-8-carryover', 'Erin/IMG_0340.mov'],
     ['Erin', 'shotgun-erin-2026-11-01-week-8-player-16033', 'Erin/IMG_0341.mov'],
     ['Leah', 'shotgun-leah-2026-11-01-week-8-player-4428718', 'Leah/IMG_8049.mov'],
@@ -275,7 +276,7 @@ test('Shotguns owner filter narrows and restores the completed archive', async (
   }
   await filter.selectOption('');
   await expect(page.locator('.shotgun-owner-tile')).toHaveCount(13);
-  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(163);
+  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(164);
 });
 
 test('Shotguns year filter updates every section and combines with the owner filter', async ({ page }) => {
@@ -298,8 +299,8 @@ test('Shotguns year filter updates every section and combines with the owner fil
   await year.selectOption('2026');
   await expect(owner).toHaveValue('Taylor');
   await expect(page.locator('.shotgun-metric').nth(0)).toContainText('Owed10');
-  await expect(page.locator('.shotgun-metric').nth(1)).toContainText('Completed83');
-  await expect(page.locator('.shotgun-metric').nth(2)).toContainText('Total93');
+  await expect(page.locator('.shotgun-metric').nth(1)).toContainText('Completed84');
+  await expect(page.locator('.shotgun-metric').nth(2)).toContainText('Total94');
   await expect(page.locator('.shotgun-owed-record')).toHaveCount(10);
   await expect(page.locator('.shotgun-owner-overview-card')).toHaveCount(13);
   await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(2);
@@ -307,16 +308,16 @@ test('Shotguns year filter updates every section and combines with the owner fil
   await page.locator('[data-shotgun-clear-filter]').first().click();
   await expect(owner).toHaveValue('');
   await expect(year).toHaveValue('2026');
-  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(83);
+  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(84);
   await owner.selectOption('Taylor');
   await year.selectOption('');
   await expect(owner).toHaveValue('Taylor');
-  await expect(page.locator('.shotgun-metric').nth(2)).toContainText('Total173');
+  await expect(page.locator('.shotgun-metric').nth(2)).toContainText('Total174');
   await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(6);
   await page.locator('[data-shotgun-clear-filter]').first().click();
   await expect(owner).toHaveValue('');
   await expect(year).toHaveValue('');
-  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(163);
+  await expect(page.locator('.shotgun-owner-tile .shotgun-record')).toHaveCount(164);
 });
 
 test('Shotguns shows an empty state for an owner with only owed records', async ({ page }) => {

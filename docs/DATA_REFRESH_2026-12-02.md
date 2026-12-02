@@ -14,12 +14,13 @@ Snapshot generated at 2026-12-02T14:21:29Z. No credentials or raw ESPN responses
   slot 21 are excluded. No finalized zero-or-negative starter is omitted.
 - Add six earned Shotguns: three in Week 11 and three in Week 12. The prior
   MR already contained all four Week 10 earned obligations.
-- Reconcile all twelve submitted files: four exact duplicates, seven new
-  assigned originals (eight owner completions), and one unassigned Malcolm
-  original awaiting a documented cause. Correct Mino’s chronology and remove
+- Reconcile all twelve submitted files: four exact duplicates and eight new
+  assigned originals (nine owner completions), including Malcolm’s explicitly
+  inferred redo under the user’s chronological-assignment instruction.
+  Correct Mino’s chronology and remove
   the disproved November 12 carryover. See
   [submission evidence](SHOTGUN_SUBMISSIONS_2026-12-02.md).
-- Archive: **173 obligations, 163 completed, 10 owed**. Deadline balances
+- Archive: **174 obligations, 164 completed, 10 owed**. Deadline balances
   follow the documented Thursday 19:20 Chicago rule and oldest-debt-first
   assignment. No December 3 penalties are assessed before that cutoff.
 
@@ -76,7 +77,9 @@ Snapshot generated at 2026-12-02T14:21:29Z. No credentials or raw ESPN responses
 
 Includes completed and owed obligations dated September 2026 onward; excludes
 January recordings from the prior football season. Redos stay separate from
-score-earned and deadline obligations.
+score-earned and deadline obligations. The two redo records comprise Kylie’s
+confirmed commissioner-required redo and Malcolm’s inferred redo; the latter
+is not an independently verified scoring or deadline event.
 
 | Owner | Earned | Carryovers | Redos | Owed |
 |---|---:|---:|---:|---:|
@@ -85,14 +88,14 @@ score-earned and deadline obligations.
 | Joe | 6 | 0 | 0 | 0 |
 | Kylie | 2 | 0 | 1 | 0 |
 | Leah | 8 | 2 | 0 | 3 |
-| Malcolm | 4 | 3 | 0 | 0 |
+| Malcolm | 4 | 3 | 1 | 0 |
 | Marian | 5 | 2 | 0 | 1 |
 | Mino | 8 | 0 | 0 | 1 |
 | Seth | 5 | 0 | 0 | 0 |
 | Taylor | 2 | 0 | 0 | 0 |
 | Wei | 9 | 2 | 0 | 1 |
 | Will | 6 | 4 | 0 | 4 |
-| **Total** | **63** | **14** | **1** | **10** |
+| **Total** | **63** | **14** | **2** | **10** |
 
 ## Validation notes
 
